@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A beginner-friendly guide to web development: HTML, CSS, JavaScript, accessibility, and free learning resources."
+    />
+    <title>Ahmed's Basic Website for Beginners</title>
+  </head>
+  <body>
+    <a href="#main">Skip to main content</a>
+
+    <header id="home">
+      <h1>Ahmed's Basic Website for Beginners</h1>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#form">Form</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="form">
+        <h2>Contact Form</h2>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Send us a message</legend>
+
+            <p>
+              <label for="first-name">First Name:</label>
+              <input
+                type="text"
+                id="first-name"
+                name="firstName"
+                placeholder="Your first name"
+                autocomplete="given-name"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="last-name">Last Name:</label>
+              <input
+                type="text"
+                id="last-name"
+                name="lastName"
+                placeholder="Your last name"
+                autocomplete="family-name"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="email">Email:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Your email"
+                autocomplete="email"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="topic">Topic:</label>
+              <select id="topic" name="topic">
+                <option value="question">Question</option>
+                <option value="feedback">Feedback</option>
+                <option value="suggestion">Suggest a resource</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="message">Message:</label><br />
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                cols="40"
+                placeholder="Write your message"
+                required
+              ></textarea>
+            </p>
+
+            <p>
+              <input type="checkbox" id="subscribe" name="subscribe" />
+              <label for="subscribe">Send me new learning resources</label>
+            </p>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Clear</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <section id="about">
+        <h2>About Us</h2>
+        <p>
+          Welcome to Ahmed's Basic Website for Beginners. This site introduces
+          newcomers to the fundamentals of web development through clear
+          examples and practical resources.
+        </p>
+        <p>
+          We are a team of learners and developers committed to making web
+          development accessible to everyone. Our goal is to provide clear
+          lessons, practical examples, and step-by-step guidance that help
+          visitors progress confidently from basic HTML and CSS to more advanced
+          web development skills.
+        </p>
+
+        <section id="mission">
+          <h3>Our Mission</h3>
+          <p>
+            Our mission is to build
+            <a href="https://www.evangadi.com/" target="_blank" rel="noopener"
+              >a learning website like Evangadi Networks</a
+            >
+            that supports the <b>community</b> through our work.
+          </p>
+          <p>
+            <strong>Learning web development</strong> becomes easier when you
+            practice a little every day. Reading tutorials and building small
+            projects helps you get used to
+            <a
+              href="https://developer.mozilla.org/en-US/docs/Learn_web_development"
+              target="_blank"
+              rel="noopener"
+              >web development concepts</a
+            >
+            and new technologies without feeling overwhelmed.
+          </p>
+        </section>
+
+        <section id="vision">
+          <h3>Our Vision</h3>
+          <p>
+            Our vision is a website that is visually clear, easy to use, and
+            accessible to everyone. Learn more about inclusive websites from the
+            <a
+              href="https://www.w3.org/WAI/fundamentals/accessibility-intro/"
+              target="_blank"
+              rel="noopener"
+              >W3C Web Accessibility Initiative</a
+            >.
+          </p>
+        </section>
+      </section>
+
+      <section id="services">
+        <h2>Our Services</h2>
+        <p>
+          Learn to build websites from scratch with the essential tools and
+          skills for the web.
+        </p>
+        <ul>
+          <li>
+            <a
+              href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+              target="_blank"
+              rel="noopener"
+              >HTML for structuring web pages</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://developer.mozilla.org/en-US/docs/Web/CSS"
+              target="_blank"
+              rel="noopener"
+              >CSS for styling and responsive layouts</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+              target="_blank"
+              rel="noopener"
+              >JavaScript for interactive features</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.w3.org/WAI/fundamentals/accessibility-intro/"
+              target="_blank"
+              rel="noopener"
+              >Accessibility for all users</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://web.dev/learn/design"
+              target="_blank"
+              rel="noopener"
+              >Responsive web design</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+              target="_blank"
+              rel="noopener"
+              >Search engine optimization (digital marketing basics)</a
+            >
+          </li>
+          <li>
+            <a href="https://pages.github.com/" target="_blank" rel="noopener"
+              >Publishing your website for free with GitHub Pages</a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <p>
+          Use this beginner-friendly path to learn web development one step at a
+          time. Read a lesson, practice it, and build a small project before
+          moving on.
+        </p>
+
+        <!-- Step 1 -->
+        <section id="step-html">
+          <h3>Step 1: Learn HTML</h3>
+          <p>
+            HTML gives a webpage its structure. Practice headings, paragraphs,
+            links, images, lists, and forms.
+          </p>
+
+          <figure>
+            <iframe
+              width="320"
+              height="180"
+              src="https://www.youtube.com/embed/kUMe1FH4CHE"
+              title="Learn HTML – Full Tutorial for Beginners"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <figcaption>
+              Video: Learn HTML – Full Tutorial for Beginners
+            </figcaption>
+          </figure>
+
+          <figure>
+            <iframe
+              width="320"
+              height="180"
+              src="https://www.youtube.com/embed/qz0aGYrrlhU"
+              title="HTML Tutorial for Beginners: HTML Crash Course"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <figcaption>
+              Video: HTML Tutorial for Beginners – HTML Crash Course
+            </figcaption>
+          </figure>
+
+          <figure>
+            <iframe
+              width="320"
+              height="180"
+              src="https://www.youtube.com/embed/HGTJBPNC-Gw?list=PLZPZq0r_RZOPP5Yjt6IqgytMRY5uLt4y3"
+              title="HTML &amp; CSS Full Course"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <figcaption>Video: HTML &amp; CSS Full Course</figcaption>
+          </figure>
+
+          <h4>Written lessons</h4>
+          <ul>
+            <li>
+              <a
+                href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"
+                target="_blank"
+                rel="noopener"
+                >MDN: Structuring content with HTML</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.w3schools.com/html/"
+                target="_blank"
+                rel="noopener"
+                >W3Schools: HTML tutorial and examples</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/results?search_query=HTML+for+beginners+full+course"
+                target="_blank"
+                rel="noopener"
+                >YouTube: more HTML beginner video courses</a
+              >
+            </li>
+          </ul>
+        </section>
+
+        <!-- Step 2 -->
+        <section id="step-css">
+          <h3>Step 2: Learn CSS</h3>
+          <p>
+            CSS controls how a page looks. Start with selectors, colors,
+            spacing, the box model, and responsive layouts.
+          </p>
+
+          <figure>
+            <iframe
+              width="320"
+              height="180"
+              src="https://www.youtube.com/embed/wRNinF7YQqQ"
+              title="Learn CSS in 1 hour"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <figcaption>Video: Learn CSS in 1 hour</figcaption>
+          </figure>
+
+          <figure>
+            <iframe
+              width="320"
+              height="180"
+              src="https://www.youtube.com/embed/G8r00ZNopTE"
+              title="CSS - Syntax - W3Schools.com"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <figcaption>Video: CSS Syntax (W3Schools)</figcaption>
+          </figure>
+
+          <figure>
+            <iframe
+              width="320"
+              height="180"
+              src="https://www.youtube.com/embed/OXGznpKZ_sA"
+              title="CSS Tutorial – Full Course for Beginners"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <figcaption>
+              Video: CSS Tutorial – Full Course for Beginners
+            </figcaption>
+          </figure>
+
+          <h4>Written lessons</h4>
+          <ul>
+            <li>
+              <a
+                href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics"
+                target="_blank"
+                rel="noopener"
+                >MDN: CSS styling basics</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.w3schools.com/css/"
+                target="_blank"
+                rel="noopener"
+                >W3Schools: CSS tutorial and examples</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/results?search_query=CSS+for+beginners+full+course"
+                target="_blank"
+                rel="noopener"
+                >YouTube: more CSS beginner video courses</a
+              >
+            </li>
+          </ul>
+        </section>
+
+        <!-- Step 3 -->
+        <section id="step-js">
+          <h3>Step 3: Add JavaScript</h3>
+          <p>
+            JavaScript adds interaction. Learn variables, functions, conditions,
+            events, and how to update a webpage.
+          </p>
+          <ul>
+            <li>
+              <a
+                href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting"
+                target="_blank"
+                rel="noopener"
+                >MDN: JavaScript scripting basics</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/"
+                target="_blank"
+                rel="noopener"
+                >freeCodeCamp: JavaScript practice</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.w3schools.com/js/"
+                target="_blank"
+                rel="noopener"
+                >W3Schools: JavaScript tutorial</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/results?search_query=JavaScript+for+beginners+full+course"
+                target="_blank"
+                rel="noopener"
+                >YouTube: JavaScript beginner video courses</a
+              >
+            </li>
+          </ul>
+        </section>
+
+        <!-- Step 4 -->
+        <section id="step-practice">
+          <h3>Step 4: Practice and build</h3>
+          <p>
+            Projects turn lessons into real skills. Start small and build
+            something every week.
+          </p>
+          <ul>
+            <li>
+              <a
+                href="https://www.freecodecamp.org/learn/"
+                target="_blank"
+                rel="noopener"
+                >freeCodeCamp: free interactive lessons and projects</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.theodinproject.com/paths/foundations/courses/foundations"
+                target="_blank"
+                rel="noopener"
+                >The Odin Project: Foundations course</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.frontendmentor.io/challenges"
+                target="_blank"
+                rel="noopener"
+                >Frontend Mentor: front-end project challenges</a
+              >
+            </li>
+          </ul>
+        </section>
+
+        <!-- Step 5 -->
+        <section id="step-accessibility">
+          <h3>Step 5: Make your work accessible</h3>
+          <p>
+            Use semantic HTML, label form fields, write helpful link text, and
+            check that your pages work with a keyboard.
+          </p>
+          <ul>
+            <li>
+              <a
+                href="https://www.w3.org/WAI/fundamentals/accessibility-intro/"
+                target="_blank"
+                rel="noopener"
+                >W3C: Introduction to web accessibility</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility"
+                target="_blank"
+                rel="noopener"
+                >MDN: Accessibility basics</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://developer.mozilla.org/en-US/docs/Learn_web_development"
+                target="_blank"
+                rel="noopener"
+                >MDN: Learn web development</a
+              >
+            </li>
+          </ul>
+        </section>
+
+        <!-- Study plan -->
+        <section id="study-plan">
+          <h3>A simple study plan</h3>
+          <ol>
+            <li>Study HTML first, then CSS, then JavaScript.</li>
+            <li>
+              Practice for 30–60 minutes a day and type the examples yourself.
+            </li>
+            <li>
+              Build a personal profile page, style it, then add one interactive
+              feature.
+            </li>
+            <li>Test your page on a phone and fix any issues you find.</li>
+          </ol>
+
+          <table border="1">
+            <caption>
+              Suggested learning roadmap
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Stage</th>
+                <th scope="col">Focus</th>
+                <th scope="col">Mini project</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1</th>
+                <td>HTML</td>
+                <td>Personal profile page</td>
+              </tr>
+              <tr>
+                <th scope="row">2</th>
+                <td>CSS</td>
+                <td>Style the profile page and make it responsive</td>
+              </tr>
+              <tr>
+                <th scope="row">3</th>
+                <td>JavaScript</td>
+                <td>Add a to-do list or a simple calculator</td>
+              </tr>
+              <tr>
+                <th scope="row">4</th>
+                <td>Publishing</td>
+                <td>Put your site online with GitHub Pages</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </section>
+
+      <!-- ================= TOOLS ================= -->
+      <section id="tools">
+        <h2>Helpful Tools</h2>
+        <p>These free tools make learning and building websites easier.</p>
+        <dl>
+          <dt>
+            <a
+              href="https://code.visualstudio.com/"
+              target="_blank"
+              rel="noopener"
+              >Visual Studio Code</a
+            >
+          </dt>
+          <dd>
+            A free code editor with helpful features for HTML, CSS, and
+            JavaScript.
+          </dd>
+
+          <dt>
+            <a
+              href="https://developer.chrome.com/docs/devtools"
+              target="_blank"
+              rel="noopener"
+              >Chrome DevTools</a
+            >
+          </dt>
+          <dd>
+            Built-in browser tools for inspecting and debugging your pages.
+          </dd>
+
+          <dt>
+            <a href="https://validator.w3.org/" target="_blank" rel="noopener"
+              >W3C Markup Validator</a
+            >
+          </dt>
+          <dd>
+            Checks your HTML for mistakes such as unclosed or misplaced tags.
+          </dd>
+
+          <dt>
+            <a href="https://caniuse.com/" target="_blank" rel="noopener"
+              >Can I use</a
+            >
+          </dt>
+          <dd>
+            Shows which browsers support a given HTML, CSS, or JavaScript
+            feature.
+          </dd>
+
+          <dt>
+            <a href="https://git-scm.com/" target="_blank" rel="noopener"
+              >Git</a
+            >
+            and
+            <a href="https://github.com/" target="_blank" rel="noopener"
+              >GitHub</a
+            >
+          </dt>
+          <dd>Save your project history and share your code with others.</dd>
+        </dl>
+      </section>
+
+      <!-- ================= FAQ ================= -->
+      <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+          <summary>Do I need to pay to learn web development?</summary>
+          <p>
+            No. MDN, freeCodeCamp, and The Odin Project all offer free lessons,
+            and Visual Studio Code is a free editor.
+          </p>
+        </details>
+
+        <details>
+          <summary>Which language should I learn first?</summary>
+          <p>
+            Start with HTML, then CSS, then JavaScript. Each one builds on the
+            one before it.
+          </p>
+        </details>
+
+        <details>
+          <summary>How often should I practice?</summary>
+          <p>
+            Short, regular sessions work well. Even 30 minutes a day helps you
+            build the habit.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I know if my HTML has mistakes?</summary>
+          <p>
+            Paste it into the W3C Markup Validator listed in the Tools section,
+            and indent your code so unclosed tags are easy to spot.
+          </p>
+        </details>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section id="contact">
+        <h2>Contact Us</h2>
+        <p>
+          Have questions or feedback? We'd love to hear from you! Use the
+          <a href="#form">contact form</a> to send us a message.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p><a href="#home">Back to top</a></p>
+      <p>
+        &copy; 2026 Ahmed's Basic Website for Beginners. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>
