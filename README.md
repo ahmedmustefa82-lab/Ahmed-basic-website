@@ -21,7 +21,7 @@ Ahmed's Basic Website is a beginner-friendly website that introduces basic web d
 ## 🛠️ Technologies Used
 
 - HTML5
-- CSS (if included in the project)
+
 
 ## 🚀 Live Website
 
